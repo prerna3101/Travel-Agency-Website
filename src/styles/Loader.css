@@ -1,0 +1,39 @@
+.loader-wrapper{
+
+    position:fixed;
+    inset:0;
+
+    background:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:99999;
+
+}
+
+.loader{
+
+    width:70px;
+    height:70px;
+
+    border-radius:50%;
+
+    border:6px solid #ddd;
+
+    border-top:6px solid var(--secondary);
+
+    animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+    100%{
+
+        transform:rotate(360deg);
+
+    }
+
+}

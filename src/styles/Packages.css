@@ -1,0 +1,135 @@
+.packages{
+    background:#ffffff;
+}
+
+.package-card{
+
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    position:relative;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    transition:.4s;
+
+}
+
+.package-card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.package-card img{
+
+    height:240px;
+    object-fit:cover;
+    transition:.5s;
+
+}
+
+.package-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.featured-badge{
+
+    position:absolute;
+    top:15px;
+    left:15px;
+
+    background:var(--accent);
+    color:var(--text);
+
+    padding:8px 18px;
+
+    border-radius:30px;
+    font-size:.8rem;
+    font-weight:600;
+
+}
+
+.package-content{
+
+    padding:25px;
+
+}
+
+.package-content h3{
+
+    color:var(--primary);
+    font-weight:700;
+
+}
+
+.package-info{
+
+    display:flex;
+    justify-content:space-between;
+    margin:20px 0;
+    color:#666;
+    font-size:.95rem;
+
+}
+
+.package-info svg{
+
+    color:var(--secondary);
+    margin-right:6px;
+
+}
+
+.package-content ul{
+
+    padding-left:0;
+
+}
+
+.package-content li{
+
+    margin-bottom:12px;
+    color:#555;
+
+}
+
+.package-content li svg{
+
+    color:var(--secondary);
+    margin-right:10px;
+
+}
+
+.package-footer{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:25px;
+
+}
+
+.package-footer h4{
+
+    color:var(--secondary);
+    font-weight:700;
+
+}
+
+.package-btn{
+
+    background:var(--primary);
+    color:white;
+    border-radius:30px;
+    padding:10px 22px;
+    transition:.3s;
+
+}
+
+.package-btn:hover{
+
+    background:var(--secondary);
+    color:white;
+
+}
